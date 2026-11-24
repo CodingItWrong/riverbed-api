@@ -41,6 +41,8 @@ module Riverbed
 
     config.autoload_paths << "#{Rails.root}/lib"
 
+    config.active_record.schema_format = :sql
+
     config.after_initialize do
       require "custom_token_response"
     end
